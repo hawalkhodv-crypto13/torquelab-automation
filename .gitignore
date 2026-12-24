@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# TorqueLab runtime/private data (never commit)
+/config.json
+/secrets/
+/inbox/
+/assets/
+/data/
+/.venv/
+client_secrets.json
+token.json
+*.mp4
+*.wav
+*.sqlite
